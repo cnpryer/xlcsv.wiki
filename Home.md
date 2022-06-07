@@ -1,4 +1,4 @@
-This project aims to build simple CSV IO formatting from Excel files using `openpyxl`.
+This project aims to build simple CSV IO formatting from Excel files using [`openpyxl`](https://openpyxl.readthedocs.io/en/stable/).
 
 A micropackage for consuming Excel as CSV.
 
