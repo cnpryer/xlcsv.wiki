@@ -1,9 +1,9 @@
 ```python
 import polars as pl
 
-from xlcsv import csv_stringio_from_excel
+from xlcsv import excel_to_csv_buffer
 
 
-buffer = csv_stringio_from_excel("my-file.xlsx")
+buffer = excel_to_csv_buffer("my-file.xlsx")
 df = pl.read_csv(buffer)
 ```
