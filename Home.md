@@ -7,6 +7,25 @@ This project aims to build simple CSV IO formatting from Excel files using `open
 
 A micropackage for consuming Excel as CSV.
 
+```python
+def excel_to_csv_buffer(
+    file_like: Union[str, BytesIO, Path, BinaryIO, bytes],
+    sheet_name: Optional[str] = "Sheet1",
+) -> StringIO:
+    """Build a reset StringIO buffer of CSV data from Excel.
+    Args:
+        file_like (Union[str, BytesIO, Path, BinaryIO, bytes]):
+            Path to a file or a file-like object. Objects with a
+            ``read()`` method, such as a file handler
+            (e.g. via builtin ``open`` function) or ``BytesIO``.
+        sheet_name (Optional[str], optional): Name of sheet to read.
+            Defaults to "Sheet1".
+    Returns:
+        StringIO: Reset String IO buffer.
+    """
+    # ...
+```
+
 ### Motivation
 
 Excel is a large surface area to support and most of the time CSV is all you need. In `DataFrame` libraries you might read data from Excel, so instead of supporting `read_excel` you can just construct your `DataFrame`s using CSV `StringIO` buffers.
