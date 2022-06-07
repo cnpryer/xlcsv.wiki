@@ -18,3 +18,5 @@ from xlcsv import csv_stringio_from_excel
 buffer = csv_stringio_from_excel("my-file.xlsx")
 df = pl.read_csv(buffer)
 ```
+
+TODO: add details [here](https://github.com/cnpryer/xlcsv/wiki/Using-%60StringIO%60-to-create-Polars-%60DataFrame%60s-from-Excel-files)
