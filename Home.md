@@ -1,6 +1,6 @@
 This project aims to build simple CSV IO with Excel files using [`openpyxl`](https://openpyxl.readthedocs.io/en/stable/).
 
-`xlcsv` micropackage for consuming Excel as CSV.
+`xlcsv` is a micropackage for consuming Excel as CSV.
 
 ```python
 def excel_to_csv_buffer(
