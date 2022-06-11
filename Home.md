@@ -7,6 +7,7 @@ def excel_to_csv_buffer(
     file_like: Union[str, BytesIO, Path, BinaryIO, bytes],
     sheet_name: Optional[str] = None,
     sheet_index: Optional[int] = None,
+    openpyxl_options: Optional[dict] = dict(DEFAULT_OPENPYXL_OPTIONS),
 ) -> StringIO:
     """Build a reset StringIO buffer of CSV data from Excel.
 
@@ -19,6 +20,8 @@ def excel_to_csv_buffer(
             Defaults to None.
         sheet_index (Optional[int], optional): Position of sheet in book.
             Defaults to None.
+        openpyxl_options (Optional[dict], optional): Extra openpyxl options
+            for parsing Excel files.
 
     Returns:
         StringIO: Reset String IO buffer.
